@@ -10,3 +10,15 @@ Nästa gång skall jag fortsätta lite på projektbeskrivningen och sedan börja
 Jag har aldrig gjort ett forum så många funktioner kommer vara kluriga.
 
 ***
+## 2018-03-22
+### Vad har jag gjort?
+Jag har gjort klart mockups.
+Jag har börjat på loginsystem.
+### Vad var svårt/problem?
+Det var svårt med loginsystem så jag kom inte så långt.
+### Vad ska jag göra nästa gång?
+Jag ska fortsätta på loginsystemet.
+**Vad för problem förväntar du dig stöta på?**
+
+***
+
