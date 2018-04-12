@@ -21,4 +21,15 @@ Jag ska fortsätta på loginsystemet.
 ### Vad för problem förväntar du dig stöta på?
 
 ***
+## 2018-04-12
+### Vad har jag gjort?
+Jag är nästan helt färdig med loginsystemet och jag har gjort lite css-grejor.
+### Vad var svårt/problem?
+Jag glömde av att man måste använda "=" om man vill visa variabler i slim. Jag försökte använda "-".
+### Vad ska jag göra nästa gång?
+Jag ska börja på själva funktionerna i sidan, att lägga up posts och kommentera etc.
+### Vad för problem förväntar du dig stöta på?
+Det kommer vara problematiskt med funktioner i sidan, jag vill helst inte refresha varje gång jag klickar på något.
+
+***
 
