@@ -32,4 +32,15 @@ Jag ska börja på själva funktionerna i sidan, att lägga up posts och komment
 Det kommer vara problematiskt med funktioner i sidan, jag vill helst inte refresha varje gång jag klickar på något.
 
 ***
+## 2018-04-19
+### Vad har jag gjort?
+Jag har börjat med posts-systemet, man kan se alla posts och nästan skapa nya.
+### Vad var svårt/problem?
+Jag glömde ett kommatecken som jag satt fast på en stund.
+### Vad ska jag göra nästa gång?
+Jag ska fortsätta med post systemet och kommentarer och voting.
+### Vad för problem förväntar du dig stöta på?
+Röstning på kommentarer och posts kommer vara lite svårt.
+
+***
 
