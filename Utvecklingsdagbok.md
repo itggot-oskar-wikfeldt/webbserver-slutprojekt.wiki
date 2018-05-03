@@ -51,7 +51,7 @@ Det var svårt att centrera sidan fast ha inloggningsmodulen vid sidan.
 ### Vad ska jag göra nästa gång?
 Nästa gång ska jag göra så att man kan adda vänner
 ### Vad för problem förväntar du dig stöta på?
-Röstning på kommentarer och posts kommer vara lite svårt.
+Det kommer vara ganska lätt så nemas problemas.
 
 ***
 
