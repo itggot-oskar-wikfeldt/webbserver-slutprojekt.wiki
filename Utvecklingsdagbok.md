@@ -43,4 +43,15 @@ Jag ska fortsätta med post systemet och kommentarer och voting.
 Röstning på kommentarer och posts kommer vara lite svårt.
 
 ***
+## 2018-04-28
+### Vad har jag gjort?
+Jag har fixat snyggare css, man kan kommentera på posts, jag valde att inte implentera röstning. Man kan ha vänner nu. Man kan se sina vänner.
+### Vad var svårt/problem?
+Det var svårt att centrera sidan fast ha inloggningsmodulen vid sidan.
+### Vad ska jag göra nästa gång?
+Nästa gång ska jag göra så att man kan adda vänner
+### Vad för problem förväntar du dig stöta på?
+Röstning på kommentarer och posts kommer vara lite svårt.
+
+***
 
